@@ -1,0 +1,11 @@
+user_id,product_id,rating,sentiment_score,review_text
+U005394,P001726,4,-0.25,"Not as expected, quality is poor."
+U008311,P000613,5,-0.25,"Not as expected, quality is poor."
+U007526,P001381,5,-0.25,"Not as expected, quality is poor."
+U007201,P001243,4,-0.25,"Not as expected, quality is poor."
+U007902,P000076,4,-0.25,"Not as expected, quality is poor."
+U008550,P001083,5,-0.25,"Not as expected, quality is poor."
+U003749,P001874,4,-0.25,"Not as expected, quality is poor."
+U007269,P000444,5,-0.25,"Not as expected, quality is poor."
+U007676,P001066,5,-0.25,"Not as expected, quality is poor."
+U000078,P000172,4,-0.25,"Not as expected, quality is poor."

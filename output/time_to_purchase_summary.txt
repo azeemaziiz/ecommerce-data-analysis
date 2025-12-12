@@ -1,0 +1,2 @@
+Average Time to Purchase: 5097.58 hours
+Median Time to Purchase: 4247.00 hours

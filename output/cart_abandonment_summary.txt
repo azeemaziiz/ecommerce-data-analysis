@@ -1,0 +1,4 @@
+Total users who added to cart: 6994
+Users who purchased: 8635
+Users who abandoned cart: 968
+Cart abandonment rate: 13.84%

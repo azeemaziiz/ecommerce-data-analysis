@@ -1,0 +1,118 @@
+================================================================================
+E-COMMERCE DATA ANALYSIS - COMPREHENSIVE REPORT
+================================================================================
+Generated: 2025-11-24 21:06:49
+
+--------------------------------------------------------------------------------
+PHASE 1: EXPLORATORY & DESCRIPTIVE ANALYTICS
+--------------------------------------------------------------------------------
+
+[SALES OVERVIEW]
+Average Order Value (AOV): $595.93
+Total Orders: 20000
+Total Revenue: $11918668.95
+
+
+[VISUALIZATIONS GENERATED]
+  - Geographic Distribution
+  - User Acquisition Trends
+  - Product Performance
+  - Sales Trends
+
+--------------------------------------------------------------------------------
+PHASE 2: DIAGNOSTIC ANALYTICS
+--------------------------------------------------------------------------------
+
+[CONVERSION FUNNEL]
+   Stage  Users  Conversion_Rate  Drop_Off_Rate
+    View   9961           100.00           0.00
+    Cart   6994            70.21          29.79
+Purchase   8635            86.69          13.31
+
+[CART ABANDONMENT]
+Total users who added to cart: 6994
+Users who purchased: 8635
+Users who abandoned cart: 968
+Cart abandonment rate: 13.84%
+
+
+--------------------------------------------------------------------------------
+PHASE 3: PREDICTIVE ANALYTICS
+--------------------------------------------------------------------------------
+
+[CUSTOMER LIFETIME VALUE]
+  Top 20% Customers: 1727 users
+  Average CLV: $3661.04
+  Total CLV: $6322617.63
+
+[CHURN PREDICTION]
+  High-Risk Users: 6345
+  Avg Churn Probability: 99.96%
+
+--------------------------------------------------------------------------------
+PHASE 4: PRESCRIPTIVE ANALYTICS
+--------------------------------------------------------------------------------
+
+[SENTIMENT ANALYSIS]
+  Positive: 7438 (49.6%)
+  Neutral: 6015 (40.1%)
+  Negative: 1547 (10.3%)
+
+================================================================================
+ACTIONABLE MARKETING STRATEGIES
+================================================================================
+
+1. HIGH-VALUE LOOKALIKE AUDIENCES
+   File: output/high_value_users.csv
+   Action: Upload to Google/Meta Ads
+
+2. CART ABANDONMENT RETARGETING
+   File: output/abandoned_cart_users.csv
+   Action: Email + Display Ads within 24h
+
+3. CHURN PREVENTION CAMPAIGN
+   File: output/churn_risk_users.csv
+   Action: Win-back emails
+
+4. PERSONALIZED RECOMMENDATIONS
+   File: output/user_recommendations.csv
+   Action: Integrate with website/email
+
+================================================================================
+FILES GENERATED
+================================================================================
+
+[MARKETING LISTS]
+  * high_value_users.csv
+  * churn_risk_users.csv
+  * abandoned_cart_users.csv
+  * user_recommendations.csv
+
+[ANALYSIS FILES]
+  * funnel_analysis.csv
+  * sentiment_analysis.csv
+  * demand_forecast.csv
+  * clv_predictions.csv
+
+[VISUALIZATIONS]
+  * 10_time_to_purchase.png
+  * 11_abandoned_products.png
+  * 12_clv_distribution.png
+  * 13_churn_feature_importance.png
+  * 14_churn_confusion_matrix.png
+  * 15_demand_forecast.png
+  * 18_sentiment_distribution.png
+  * 19_rating_sentiment_correlation.png
+  * 1_geo_distribution.png
+  * 2_acquisition_rate.png
+  * 3_gender_split.png
+  * 4_top_products_revenue.png
+  * 5_category_performance.png
+  * 6_price_elasticity.png
+  * 7_daily_sales.png
+  * 8_funnel_analysis.png
+  * 9_dropoff_analysis.png
+
+================================================================================
+END OF REPORT
+================================================================================

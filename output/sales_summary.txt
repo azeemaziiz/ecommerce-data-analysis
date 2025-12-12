@@ -1,0 +1,3 @@
+Average Order Value (AOV): $595.93
+Total Orders: 20000
+Total Revenue: $11918668.95
