@@ -2,6 +2,19 @@
 
 A comprehensive data analysis project that transforms raw e-commerce data into actionable marketing strategies through advanced analytics, predictive modeling, and professional reporting.
 
+## 🖥️ Live Dashboard
+
+An interactive Streamlit dashboard (`app.py`) turns this analysis into something you can explore in 30 seconds — KPIs, revenue trends, customer segments, the conversion funnel, and prescriptive recommendations, all computed from the data in this repo.
+
+**Run it locally:**
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+**Deploy it (free):** Streamlit Community Cloud → New app → select this repo (`azeemaziiz/ecommerce-data-analysis`), branch `main`, main file `app.py` → Deploy. No live URL exists yet — one is created when the app is deployed from Streamlit Cloud.
+
 ## 📊 Project Overview
 
 This project analyzes e-commerce data to deliver:
