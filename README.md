@@ -13,7 +13,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-**Deploy it (free):** Streamlit Community Cloud → New app → select this repo (`azeemaziiz/ecommerce-data-analysis`), branch `main`, main file `app.py` → Deploy. No live URL exists yet — one is created when the app is deployed from Streamlit Cloud.
+**Live demo:** [https://ecommerce-data-analysis-92.streamlit.app/](https://ecommerce-data-analysis-92.streamlit.app/) — deployed on Streamlit Community Cloud.
 
 ## 📊 Project Overview
 
